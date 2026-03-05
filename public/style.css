@@ -1,0 +1,66 @@
+.margin-b-15 {
+  margin-bottom: 20px;
+}
+
+.heading {
+  text-align: center;
+}
+a {
+  color: rgb(102, 174, 223) !important;
+}
+
+.questions {
+  border: 1px solid rgb(183, 183, 184) !important;
+  padding: 13px;
+  margin: 15px;
+  border-radius: 10px;
+}
+
+.questions-a {
+  padding: 8px;
+  margin: 0px;
+}
+
+.qsa {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgb(183, 183, 184) !important;
+  padding: 5px;
+  border-radius: 10px;
+  margin: 13px;
+}
+
+.questions-a a,
+.questions a {
+  text-decoration: none;
+  color: rgb(61, 141, 184) !important;
+}
+
+.qs-ans-qs {
+  color: rgb(61, 141, 184) !important;
+  margin-bottom: 13px;
+}
+
+.dlt-btn a {
+  text-decoration: none;
+  color: white !important;
+}
+
+.qs-ans-qs-p {
+  margin-bottom: 15px;
+}
+
+.answer-wrapper {
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: rgb(232, 229, 229);
+}
+
+.nav-bar {
+  background-color: rgb(237, 234, 234);
+}
+
+.user-area {
+  margin: 0;
+  border: 0px;
+}
